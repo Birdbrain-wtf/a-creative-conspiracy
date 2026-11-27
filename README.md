@@ -2,6 +2,8 @@
 
 **Birdbrain Working Paper Nº 1 · draft for discussion**
 
+**Its home is now [Birdbrain-wtf/publications](https://github.com/Birdbrain-wtf/publications/tree/main/content/articles/people-as-weights), with Birdbrain's other papers, and it reads on the web at [birdbrain.wtf/paper](https://birdbrain.wtf/paper).** New editions are published there. This repository keeps the first edition so existing links still work.
+
 A group that works together long enough builds shared context none of its members holds alone. This paper proposes a collective in which that context is kept in an open, attested record, a published router reads each question against it, and the members themselves are the weights: each person's judgement counts per question, not by a fixed rank. It is a thesis setting out a research direction, not a specification. It covers the idea, how a router would work in outline, six constraints any weighting must meet before it governs anything, the failure modes we expect, and a path from one member, one vote, through shadow weights, to live weights.
 
 - Paper: [`people-as-weights.pdf`](people-as-weights.pdf)
